@@ -1,0 +1,55 @@
+# 国外 AI 服务（走代理）
+# 由 kenzocn 维护
+
+# === Meta AI（原 MuseAi.list 合并）===
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN,hatch.ecto1.ai
+DOMAIN,node.hatch.one
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+
+# === AI 绘图 ===
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,krea.ai
+
+# === AI 语音 ===
+DOMAIN-SUFFIX,elevenlabs.io
+
+# === AI 音乐 ===
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,udio.com
+
+# === AI 视频 ===
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,pika.art
+
+# === 模型社区 / API ===
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,cohere.ai
+
+# === 对话 / 聚合 ===
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,you.com
+DOMAIN-SUFFIX,phind.com
+
+# === AI 开发 / 编程 ===
+DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,lovable.dev
