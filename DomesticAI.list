@@ -1,0 +1,87 @@
+# 国内 AI 服务（直连）
+# 由 kenzocn 维护
+
+# DeepSeek 深度求索
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseek.ai
+
+# Kimi / 月之暗面 Moonshot
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,kimi.moonshot.cn
+
+# 百度：文心一言 / 千帆 / AI Studio
+DOMAIN-SUFFIX,yiyan.baidu.com
+DOMAIN-SUFFIX,qianfan.baidu.com
+DOMAIN-SUFFIX,aistudio.baidu.com
+DOMAIN-SUFFIX,chat.baidu.com
+
+# 阿里：通义千问 / 百炼 / 魔搭 / DashScope
+DOMAIN-SUFFIX,tongyi.aliyun.com
+DOMAIN-SUFFIX,qianwen.aliyun.com
+DOMAIN-SUFFIX,dashscope.aliyun.com
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
+DOMAIN-SUFFIX,bailian.aliyun.com
+DOMAIN-SUFFIX,modelscope.cn
+
+# 字节：豆包 / 扣子 / 火山引擎(方舟)
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,coze.cn
+DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,volces.com
+
+# 智谱 AI / 清言 / BigModel
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,chatglm.com
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,zhipuai.cn
+DOMAIN-SUFFIX,zhipuai.com
+
+# 讯飞星火
+DOMAIN-SUFFIX,xfyun.cn
+DOMAIN-SUFFIX,xf-yun.com
+
+# 腾讯：混元 / 元宝
+DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN-SUFFIX,yuanbao.tencent.com
+
+# MiniMax / 海螺
+DOMAIN-SUFFIX,minimax.chat
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,hailuoai.com
+
+# 百川智能
+DOMAIN-SUFFIX,baichuan-ai.com
+
+# 昆仑万维：天工 / Skywork
+DOMAIN-SUFFIX,tiangong.cn
+DOMAIN-SUFFIX,skywork.ai
+
+# 阶跃星辰 StepFun
+DOMAIN-SUFFIX,stepfun.com
+DOMAIN-SUFFIX,stepfun.cn
+
+# 零一万物
+DOMAIN-SUFFIX,01.ai
+DOMAIN-SUFFIX,lingyiwanwu.com
+DOMAIN-SUFFIX,yi-ai.com
+
+# 秘塔 Metaso
+DOMAIN-SUFFIX,metaso.cn
+
+# 商汤：日日新 / SenseCore
+DOMAIN-SUFFIX,sensetime.com
+DOMAIN-SUFFIX,sensecore.cn
+
+# 面壁 OpenBMB
+DOMAIN-SUFFIX,openbmb.cn
+
+# 智源研究院 BAAI
+DOMAIN-SUFFIX,baai.ac.cn
+
+# 上海AI实验室 / OpenXLab
+DOMAIN-SUFFIX,openxlab.org.cn
+
+# Hugging Face 国内镜像
+DOMAIN-SUFFIX,hf-mirror.com
