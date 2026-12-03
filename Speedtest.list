@@ -1,5 +1,21 @@
-# Speedtest
+# ===== Ookla 官方域名 =====
 DOMAIN-SUFFIX,speedtest.net
-DOMAIN-SUFFIX,ping0.cc
+DOMAIN-SUFFIX,speedtest.co
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-SUFFIX,speedtest.app
+DOMAIN-SUFFIX,ookla.com
 DOMAIN-SUFFIX,ooklaserver.net
-DOMAIN,speed.dler.io
+DOMAIN-SUFFIX,pingtest.net
+DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,webtest.net
+
+# ===== 其他测速站（Cloudflare / dler / ping0）=====
+DOMAIN-SUFFIX,fast.com
+DOMAIN-SUFFIX,speed.cloudflare.com
+DOMAIN-SUFFIX,speed.dler.io
+DOMAIN-SUFFIX,ping0.cc
+
+# ===== 关键字兜底：第三方 Ookla 测速服务器 =====
+DOMAIN-KEYWORD,speedtest
+DOMAIN-KEYWORD,ookla
+DOMAIN-KEYWORD,mbspeed
